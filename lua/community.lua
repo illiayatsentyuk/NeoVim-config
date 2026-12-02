@@ -1,4 +1,4 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
+-- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 -- AstroCommunity: import any community modules here
 -- We import this file in `lazy_setup.lua` before the `plugins/` folder.
@@ -8,5 +8,24 @@ if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 return {
   "AstroNvim/astrocommunity",
   { import = "astrocommunity.pack.lua" },
+
+  -- C / C++
+  { import = "astrocommunity.pack.cpp" },
+  { import = "astrocommunity.pack.cmake" },
+
+  -- JS / TS / Node / React
+  { import = "astrocommunity.pack.typescript" },
+
+  -- Vue / Nuxt
+  { import = "astrocommunity.pack.vue" },
+
+  -- Веб загалом
+  { import = "astrocommunity.pack.html-css" },
+  { import = "astrocommunity.pack.tailwindcss" }, -- прибери, якщо не використовуєш Tailwind
+  { import = "astrocommunity.pack.json" },
+
+  -- Лінтинг і форматування
+  { import = "astrocommunity.pack.eslint" },
+  { import = "astrocommunity.pack.prettier" },
   -- import/override with your plugins folder
 }
