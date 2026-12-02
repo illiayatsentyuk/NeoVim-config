@@ -27,5 +27,9 @@ return {
   -- Лінтинг і форматування
   { import = "astrocommunity.pack.eslint" },
   { import = "astrocommunity.pack.prettier" },
+
+  -- Трекінг часу
+  { import = "astrocommunity.media.vim-wakatime" },
+  { import = "astrocommunity.bars-and-lines.wakastat" }, -- необов'язково: показує час за сьогодні в статус-барі
   -- import/override with your plugins folder
 }
