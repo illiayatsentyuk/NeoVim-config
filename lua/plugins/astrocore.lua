@@ -73,12 +73,21 @@ return {
           desc = "Close buffer from tabline",
         },
 
+        ["<Leader>t1"] = { "<Cmd>1ToggleTerm direction=horizontal<CR>", desc = "Terminal 1" },
+        ["<Leader>t2"] = { "<Cmd>2ToggleTerm direction=horizontal<CR>", desc = "Terminal 2" },
+        ["<Leader>t3"] = { "<Cmd>3ToggleTerm direction=float<CR>", desc = "Terminal 3 (float)" },
+        ["<Leader>ts"] = { "<Cmd>TermSelect<CR>", desc = "Select terminal" },
+
         -- tables with just a `desc` key will be registered with which-key if it's installed
         -- this is useful for naming menus
         -- ["<Leader>b"] = { desc = "Buffers" },
 
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
+      },
+      t = {
+        ["<C-q>"] = { "<Cmd>ToggleTerm<CR>", desc = "Hide terminal" },
+        ["<Esc><Esc>"] = { "<C-\\><C-n>", desc = "Exit terminal mode" },
       },
     },
   },
