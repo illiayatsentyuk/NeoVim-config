@@ -24,6 +24,14 @@ return {
   { import = "astrocommunity.pack.tailwindcss" }, -- прибери, якщо не використовуєш Tailwind
   { import = "astrocommunity.pack.json" },
 
-  -- Лінтинг і форматуванн
+  -- Лінтинг і форматування
+  { import = "astrocommunity.pack.eslint" },
+  { import = "astrocommunity.pack.prettier" },
+
+  -- Автозбереження
   { import = "astrocommunity.editing-support.auto-save-nvim" },
+
+  -- Трекінг часу
+  { import = "astrocommunity.media.vim-wakatime" },
+  { import = "astrocommunity.bars-and-lines.wakastat" }, -- час за сьогодні в статус-барі
 }
