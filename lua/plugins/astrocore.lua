@@ -72,6 +72,9 @@ return {
           desc = "Close buffer from tabline",
         },
 
+        -- Ctrl+s: завжди записує файл (навіть якщо автосейв уже зберіг), тож форматер спрацює
+        ["<C-S>"] = { "<Cmd>silent! write<CR>", desc = "Save and format" },
+
         ["<Leader>t1"] = { "<Cmd>1ToggleTerm direction=horizontal<CR>", desc = "Terminal 1" },
         ["<Leader>t2"] = { "<Cmd>2ToggleTerm direction=horizontal<CR>", desc = "Terminal 2" },
         ["<Leader>t3"] = { "<Cmd>3ToggleTerm direction=float<CR>", desc = "Terminal 3 (float)" },
@@ -83,6 +86,12 @@ return {
 
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
+      },
+      i = {
+        ["<C-S>"] = { "<Esc><Cmd>silent! write<CR>", desc = "Save and format" },
+      },
+      x = {
+        ["<C-S>"] = { "<Esc><Cmd>silent! write<CR>", desc = "Save and format" },
       },
       t = {
         ["<C-q>"] = { "<Cmd>ToggleTerm<CR>", desc = "Hide terminal" },

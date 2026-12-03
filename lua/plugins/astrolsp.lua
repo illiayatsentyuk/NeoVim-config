@@ -19,6 +19,8 @@ return {
       -- control auto formatting on save
       format_on_save = {
         enabled = true, -- enable or disable format on save globally
+        -- не форматувати, коли файл зберігає автосейв (auto-save.nvim), лише при ручному :w / Ctrl+s
+        filter = function(_) return not vim.g.autosave_writing end,
         allow_filetypes = { -- enable format on save for specified filetypes only
           -- "go",
         },
