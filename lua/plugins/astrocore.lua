@@ -1,4 +1,3 @@
-
 -- AstroCore provides a central place to modify mappings, vim options, autocommands, and more!
 -- Configuration documentation can be found with `:h astrocore`
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
@@ -86,6 +85,11 @@ return {
 
         -- setting a mapping to false will disable it
         -- ["<C-S>"] = false,
+
+        ["<Leader>td"] = {
+          function() require("astrocore").toggle_term_cmd { cmd = "lazysql", direction = "float" } end,
+          desc = "Database (lazysql)",
+        },
       },
       i = {
         ["<C-S>"] = { "<Esc><Cmd>silent! write<CR>", desc = "Save and format" },
