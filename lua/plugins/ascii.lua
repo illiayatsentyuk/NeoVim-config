@@ -15,9 +15,9 @@ return {
       -- варіант 2: випадковий з підкатегорії
       -- local art = ascii.get_random("animals", "cats")
       -- варіант 3: зовсім випадковий
-      -- local art = ascii.get_random_global()
+      local art = ascii.get_random_global()
       -- варіант 4: випадковий, але ~7 з 10 артів — про Японію
-      local art = ascii.get_random_weighted { favorite = "japan", ratio = 0.7 }
+      ---local art = ascii.get_random_weighted { favorite = "japan", ratio = 0. }
 
       opts.dashboard = opts.dashboard or {}
       opts.dashboard.preset = opts.dashboard.preset or {}
