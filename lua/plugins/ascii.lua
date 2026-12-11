@@ -1,0 +1,25 @@
+---@type LazySpec
+return {
+  {
+    dir = "~/Desktop/Projects/ascii.nvim", -- локальна копія замість завантаження
+    name = "ascii.nvim",
+    dependencies = { "MunifTanjim/nui.nvim" },
+  },
+  {
+    "folke/snacks.nvim",
+    dependencies = { "ascii.nvim" },
+    opts = function(_, opts)
+      local ascii = require "ascii"
+      -- варіант 1: конкретний арт
+      ---local art = ascii.art.text.neovim.ansi_shadow
+      -- варіант 2: випадковий з підкатегорії
+      -- local art = ascii.get_random("animals", "cats")
+      -- варіант 3: зовсім випадковий
+      local art = ascii.get_random_global()
+
+      opts.dashboard = opts.dashboard or {}
+      opts.dashboard.preset = opts.dashboard.preset or {}
+      opts.dashboard.preset.header = table.concat(art, "\n") -- snacks чекає рядок, а не таблицю
+    end,
+  },
+}
